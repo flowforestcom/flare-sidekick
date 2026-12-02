@@ -1,0 +1,10 @@
+{
+	"id": "flare-sidekick",
+	"name": "Flare Sidekick",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Obsidian companion for Flare: embed voice notes from a vault folder into their daily notes, once each, and keep the pair in sync after startup.",
+	"author": "Flowforest",
+	"authorUrl": "https://flowforest.com",
+	"isDesktopOnly": false
+}
